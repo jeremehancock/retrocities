@@ -21,49 +21,43 @@
   "projects": [
     {
       "title": "Marquee",
-      "year": 2024,
-      "description": "A self-hosted Plex media poster management app for organizing and customizing the artwork across your library. My most-starred project!",
-      "tech": ["PHP", "Self-Hosted", "Plex"],
+      "description": "A self-hosted poster manager for Plex. Swap the artwork for any movie, show, season, or collection, and lock it in so Plex won't overwrite it.",
+      "tech": ["Plex", "Posters", "Media"],
       "link": "https://getmarquee.now",
       "image": ""
     },
     {
-      "title": "CLIX",
-      "year": 2024,
-      "description": "A Plex media player that lives right in your terminal. Browse and play your library without ever leaving the command line.",
-      "tech": ["Shell", "Plex", "CLI"],
-      "link": "https://github.com/jeremehancock/CLIX",
-      "image": ""
-    },
-    {
       "title": "Glimpse",
-      "year": 2024,
-      "description": "A lightweight Plex media viewer for browsing your collection through a clean, simple web interface.",
-      "tech": ["HTML", "Plex"],
-      "link": "https://github.com/jeremehancock/Glimpse",
-      "image": ""
-    },
-    {
-      "title": "homelab.md",
-      "year": 2024,
-      "description": "Offline documentation for your homelab. Keep all your setup notes and configs handy even when the network is down.",
-      "tech": ["HTML", "Markdown", "Homelab"],
-      "link": "https://github.com/jeremehancock/homelab.md",
+      "description": "Share your Plex, Jellyfin, or Emby library as a browsable wall of posters. People just open a link: no account, no app, and no access to your server.",
+      "tech": ["Plex", "Jellyfin", "Emby"],
+      "link": "https://getglimpse.now",
       "image": ""
     },
     {
       "title": "Cinemetric",
-      "year": 2026,
-      "description": "Claude skills for your Plex server. Ask for library reports, server health checks, watch stats, and a full dashboard — all read-only, so nothing gets changed.",
-      "tech": ["Python", "Claude", "Plex"],
+      "description": "A Claude Code plugin for Plex. Ask Claude about your library, server health, or who's been watching. Read-only, so nothing on your server is changed.",
+      "tech": ["Plex", "Claude Code", "AI"],
       "link": "https://cinemetric.dev",
       "image": ""
     },
     {
-      "title": "RandomGoat.com",
-      "year": 2023,
-      "description": "Exactly what it sounds like: a website that serves up random goat GIFs. Because the web needed more goats.",
-      "tech": ["PHP", "GIFs", "Goats"],
+      "title": "CLIX",
+      "description": "A Plex media player that lives entirely in your terminal. Search and play your movies, shows, and music without ever leaving the command line.",
+      "tech": ["Plex", "Terminal", "Media"],
+      "link": "https://github.com/jeremehancock/CLIX",
+      "image": ""
+    },
+    {
+      "title": "LeafMD",
+      "description": "A markdown editor for Linux that's simple on purpose. Read your document formatted like GitHub, flip to the raw text to edit, or see both at once.",
+      "tech": ["Linux", "Markdown", "Rust"],
+      "link": "https://leafmd.app",
+      "image": ""
+    },
+    {
+      "title": "Random Goat",
+      "description": "Exactly what it sounds like: a delightfully pointless source of random goat GIFs whenever you need one. Share your favorite or embed it on your site.",
+      "tech": ["Fun", "GIFs", "Goats"],
       "link": "https://randomgoat.com",
       "image": ""
     }

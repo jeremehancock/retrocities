@@ -365,7 +365,7 @@ function renderProjects(list) {
   const grid = document.getElementById("projectGrid");
   grid.replaceChildren(...list.map((proj, i) => {
     const img = el("img", {
-      src: proj.image || placeholderImage(proj.title, i + proj.title.length),
+      src: proj.image || placeholderImage(proj.title, i),
       alt: proj.title, loading: "lazy"
     });
     const tags = el("div", { class: "tags" },
